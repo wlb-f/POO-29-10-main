@@ -1,4 +1,4 @@
-package veiculo;
+
 
 public class Barco extends Veiculo {
     public void locomover() {

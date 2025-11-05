@@ -1,4 +1,4 @@
-package sala;
+
 import java.util.ArrayList;
 
 public class Sala {

@@ -1,4 +1,4 @@
-package sala;
+
 public class Tipo {
 
     private String descricao;

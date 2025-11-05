@@ -1,4 +1,4 @@
-package sala;
+
 public class  Aluno{
     private String prontuario;
     private String nome;

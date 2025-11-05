@@ -1,4 +1,4 @@
-package sala;
+
 public class Predio {
 
     private String nome;

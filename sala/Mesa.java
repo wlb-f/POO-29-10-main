@@ -1,4 +1,4 @@
-package sala;
+
 public class Mesa {
 
     private int numero;
